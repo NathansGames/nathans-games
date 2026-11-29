@@ -7,10 +7,15 @@ Games made by Nathan and friends. The home page has a drop-down menu of every ga
 | Game | Folder | Link |
 | --- | --- | --- |
 | Coin Quest | `games/coin-quest/` | https://nathansgames.github.io/nathans-games/games/coin-quest/ |
+| Adventures of Bob | `games/adventures-of-bob/` | https://nathansgames.github.io/nathans-games/games/adventures-of-bob/ |
 
 ## How publishing works
 
 Every time someone pushes to the `main` branch, GitHub builds the site and puts the new version online, about a minute later. The steps are in `.github/workflows/publish.yml`. You can watch them in the repository's **Actions** tab.
+
+## For friends
+
+Friends can make their own games here. Read **[FRIENDS.md](FRIENDS.md)** for how, and send Nathan ideas on the [Issues page](https://github.com/NathansGames/nathans-games/issues) with the **Game idea** form.
 
 ## Adding a new game
 

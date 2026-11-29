@@ -1,0 +1,30 @@
+name: Game idea
+description: Send Nathan an idea for one of the games, or for Nathan's Games itself.
+title: "Idea: "
+labels: ["idea"]
+body:
+  - type: dropdown
+    id: game
+    attributes:
+      label: Which game is your idea for?
+      options:
+        - Coin Quest
+        - Adventures of Bob
+        - A brand-new game
+        - The Nathan's Games home page
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What's your idea?
+      description: Tell Nathan what it is and how it would work in the game.
+      placeholder: "Bob could ride a dragon in Cloud Hills, and press F to fly for 5 seconds."
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Your name
+      description: So Nathan can thank you in the game!

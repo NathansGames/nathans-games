@@ -8,12 +8,15 @@ const play = document.querySelector('#play');
 for (const game of games) {
   const option = document.createElement('option');
   option.value = game.folder;
-  option.textContent = game.name;
+  option.textContent = game.by ? `${game.name} · by ${game.by}` : game.name;
   list.append(option);
 }
 
 const chosen = () => games.find(game => game.folder === list.value) ?? games[0];
-const showAbout = () => { about.textContent = chosen()?.about ?? ''; };
+const showAbout = () => {
+  const game = chosen();
+  about.textContent = game ? `${game.about ?? ''}${game.by ? ` Made by ${game.by}.` : ''}` : '';
+};
 list.addEventListener('change', showAbout);
 showAbout();
 
