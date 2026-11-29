@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coin Quest</title>
+    <style>
+      body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #1d2b22; color: #f3ead2;
+        font-family: Georgia, serif; }
+      main { display: grid; gap: 12px; justify-items: center; padding: 16px; }
+      h1 { margin: 0; font-size: 2rem; }
+      p { margin: 0; color: #c9d6bf; }
+      #game canvas { max-width: 100%; border: 3px solid #d8b45a; border-radius: 6px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Coin Quest</h1>
+      <p>Arrow keys or WASD to move · Collect the coins · Dodge the slimes · R to restart</p>
+      <div id="game"></div>
+    </main>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
