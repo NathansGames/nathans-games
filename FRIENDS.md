@@ -1,4 +1,4 @@
-# Making your own game on Nathan's Games
+# Making your own game on Starstruck Gaming
 
 Welcome! Nathan's friends can make their own games here. Your game is yours: you design it, you change it whenever you want, and it goes online by itself every time you push.
 
@@ -21,7 +21,7 @@ Welcome! Nathan's friends can make their own games here. Your game is yours: you
    npm run dev
    ```
 
-   Then open http://127.0.0.1:5180/ to see Nathan's Games on your own computer.
+   Then open http://127.0.0.1:5180/ to see Starstruck Gaming on your own computer.
 
 ## Making a new game
 

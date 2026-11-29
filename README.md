@@ -1,4 +1,4 @@
-# Nathan's Games
+# Starstruck Gaming
 
 Games made by Nathan and friends. The home page has a drop-down menu of every game: pick one and press **Play**.
 

@@ -1,5 +1,5 @@
 name: Game idea
-description: Send Nathan an idea for one of the games, or for Nathan's Games itself.
+description: Send Nathan an idea for one of the games, or for Starstruck Gaming itself.
 title: "Idea: "
 labels: ["idea"]
 body:
@@ -11,7 +11,7 @@ body:
         - Coin Quest
         - Adventures of Bob
         - A brand-new game
-        - The Nathan's Games home page
+        - The Starstruck Gaming home page
         - Something else
     validations:
       required: true

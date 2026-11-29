@@ -1,4 +1,4 @@
-// Every game on Nathan's Games. To add a game: make a folder in games/ with its own
+// Every game on Starstruck Gaming. To add a game: make a folder in games/ with its own
 // index.html, then add a line here with your name in "by". The home page's drop-down menu
 // lists these in order. See FRIENDS.md for the full steps.
 export const games = [

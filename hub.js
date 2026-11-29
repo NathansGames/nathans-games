@@ -1,6 +1,6 @@
 import { games } from './games.js';
 
-// The Nathan's Games home page: a drop-down menu of every game, and a Play button.
+// The Starstruck Gaming home page: a drop-down menu of every game, and a Play button.
 const list = document.querySelector('#game-list');
 const about = document.querySelector('#about');
 const play = document.querySelector('#play');
