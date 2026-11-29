@@ -1,12 +1,22 @@
-# Coin Quest
+# Nathan's Games
 
-A starter game by Nathan and friends. Move the hero with the arrow keys or WASD, collect coins, and dodge the bouncing slimes. Every 5 coins, another slime joins in.
+Games made by Nathan and friends. The home page has a drop-down menu of every game: pick one and press **Play**.
 
-**Play it:** https://nathansgames.github.io/nathans-games/
+**Play them:** https://nathansgames.github.io/nathans-games/
+
+| Game | Folder | Link |
+| --- | --- | --- |
+| Coin Quest | `games/coin-quest/` | https://nathansgames.github.io/nathans-games/games/coin-quest/ |
 
 ## How publishing works
 
-Every time someone pushes to the `main` branch, GitHub builds the game and puts the new version online at the link above, about a minute later. The steps are in `.github/workflows/publish.yml`. You can watch them in the repository's **Actions** tab.
+Every time someone pushes to the `main` branch, GitHub builds the site and puts the new version online, about a minute later. The steps are in `.github/workflows/publish.yml`. You can watch them in the repository's **Actions** tab.
+
+## Adding a new game
+
+1. Make a new folder in `games/`, like `games/my-new-game/`, with an `index.html` and the game's code. Copy `games/coin-quest/` to start.
+2. Add a line for it in `games.js` (folder, name, and a short sentence about it).
+3. Push. The new game shows up in the drop-down menu automatically.
 
 ## Working on it
 
@@ -15,6 +25,4 @@ npm ci
 npm run dev
 ```
 
-Then open http://127.0.0.1:5180/. Easy-to-change numbers (speeds, lives, how often slimes join) are at the top of `src/main.js`.
-
-To help make the game, ask Nathan to add you as a collaborator in **Settings → Collaborators**.
+Then open http://127.0.0.1:5180/. To help make games, ask Nathan to add you as a collaborator in **Settings → Collaborators**.
