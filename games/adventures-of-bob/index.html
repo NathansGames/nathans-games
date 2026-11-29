@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adventures of Bob</title>
+    <style>
+      body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #1d2b22; color: #f3ead2;
+        font-family: Georgia, serif; }
+      main { display: grid; gap: 12px; justify-items: center; padding: 16px; }
+      a { color: #ffd23f; }
+      h1 { margin: 0; font-size: 2rem; }
+      p { margin: 0; color: #c9d6bf; text-align: center; }
+      #game canvas { max-width: 100%; border: 3px solid #d8b45a; border-radius: 6px; }
+      .saves { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; align-items: center; }
+      .saves select, .saves button { font: inherit; font-size: 0.95rem; padding: 6px 10px; border-radius: 6px; border: 2px solid #d8b45a; background: #2a3d30; color: #f3ead2; }
+      .saves button { cursor: pointer; }
+      #save-notice { min-height: 1.2em; color: #ffd23f; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <a href="../../">← Nathan's Games</a>
+      <h1>Adventures of Bob</h1>
+      <p>In the world: arrows / WASD to walk, E or Space to build or enter a portal. In a land: arrows / A D to run, Space / Up / W to jump, jump on snails, reach the flag, Esc to leave.</p>
+      <div class="saves">
+        <label for="save-slot">Save slot</label>
+        <select id="save-slot"></select>
+        <button id="save-button" type="button">Save game</button>
+        <button id="load-button" type="button">Load game</button>
+        <button id="new-button" type="button">New game</button>
+      </div>
+      <p id="save-notice" role="status"></p>
+      <div id="game"></div>
+    </main>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

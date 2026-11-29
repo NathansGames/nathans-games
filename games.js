@@ -6,4 +6,9 @@ export const games = [
     name: 'Coin Quest',
     about: 'Collect coins and dodge the bouncing slimes.',
   },
+  {
+    folder: 'adventures-of-bob',
+    name: 'Adventures of Bob',
+    about: "Build up Bob's village and jump through the portals to the Meadow, the Caves, and Cloud Hills.",
+  },
 ];
